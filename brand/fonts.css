@@ -1,0 +1,34 @@
+/* ============================================================
+   BRAND DESIGN SYSTEM — Brand Font (single source of truth)
+   ------------------------------------------------------------
+   Brand Sans — the real brand face, self-hosted in fonts/.
+   Four supplied weights mapped across the numeric range so body
+   (400) renders Light and headings (700) render Bold; Black (900)
+   is reserved for big display moments.
+
+   This is the ONLY place @font-face for "Brand Sans" is declared.
+   Both colors_and_type.css (root) and apex/colors_and_type.css @import
+   this file, so the faces are never declared twice / shadowed.
+
+   url() is relative to THIS stylesheet (project root → fonts/…).
+   ============================================================ */
+@font-face {
+  font-family: "Brand Sans";
+  src: url("fonts/brand-sans-extralight.otf") format("opentype");
+  font-weight: 100 275; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Brand Sans";
+  src: url("fonts/brand-sans-light.otf") format("opentype");
+  font-weight: 300 450; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Brand Sans";
+  src: url("fonts/brand-sans-bold.otf") format("opentype");
+  font-weight: 500 800; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Brand Sans";
+  src: url("fonts/brand-sans-black.otf") format("opentype");
+  font-weight: 850 1000; font-style: normal; font-display: swap;
+}

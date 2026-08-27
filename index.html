@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Spec-Driven Development · מצגות</title>
+<link rel="stylesheet" href="brand/fonts.css">
+<style>
+  :root{
+    --ink:#020140; --ink-2:#212058; --blue:#3c65e3; --green:#a2eb9a;
+    --paper:#fbfbfd; --mist:#f3f6fb; --line:#d4ddec; --slate-400:#9aa3bd; --slate-600:#5b658a;
+    --font: "Brand Sans", "Heebo", "Assistant", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-weight:400;
+       -webkit-font-smoothing:antialiased;line-height:1.6}
+  .wrap{max-width:840px;margin:0 auto;padding:64px 24px 80px}
+  .eyebrow{font-size:13px;letter-spacing:.14em;color:var(--slate-400);text-transform:uppercase;
+           direction:ltr;unicode-bidi:isolate;text-align:right}
+  h1{font-size:clamp(30px,5vw,44px);font-weight:700;line-height:1.2;margin:10px 0 14px;color:var(--ink)}
+  .lede{font-size:18px;color:var(--slate-600);max-width:62ch;margin:0 0 40px}
+  .cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  .card{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);
+        border-radius:16px;padding:26px 24px;transition:border-color .18s,transform .18s,box-shadow .18s}
+  .card:hover{border-color:var(--blue);transform:translateY(-2px);box-shadow:0 10px 28px rgba(2,1,64,.08)}
+  .card .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;padding:4px 10px;
+             border-radius:999px;background:var(--mist);color:var(--ink-2);margin-bottom:12px}
+  .card h2{font-size:21px;font-weight:700;margin:0 0 8px;color:var(--ink)}
+  .card p{margin:0;font-size:15px;color:var(--slate-600)}
+  .card .go{display:inline-block;margin-top:16px;font-size:14px;font-weight:700;color:var(--blue)}
+  .rule{height:1px;background:var(--line);margin:48px 0 28px;border:0}
+  .repo{background:var(--mist);border-radius:14px;padding:22px 24px}
+  .repo h3{margin:0 0 8px;font-size:16px;font-weight:700}
+  .repo p{margin:0 0 14px;font-size:15px;color:var(--slate-600)}
+  code{direction:ltr;unicode-bidi:isolate;display:inline-block;background:#fff;border:1px solid var(--line);
+       border-radius:8px;padding:9px 13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px}
+  a.plain{color:var(--blue);font-weight:700;text-decoration:none}
+  a.plain:hover{text-decoration:underline}
+  footer{margin-top:36px;font-size:13px;color:var(--slate-400)}
+  @media (prefers-color-scheme: dark){
+    body{background:#0b0a1f;color:#eef1f8}
+    .card{background:#141330;border-color:#2a2950}
+    .card h2,h1{color:#fff} .card .tag{background:#1e1d42;color:#c9d0e8}
+    .repo{background:#141330} .rule{background:#2a2950} code{background:#0b0a1f;border-color:#2a2950;color:#eef1f8}
+    .lede,.card p,.repo p{color:#a8b0cc}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Spec-Driven Development</div>
+  <h1>פיתוח מונחה-מפרט — שתי מצגות</h1>
+  <p class="lede">שתי גרסאות של אותה שיטה: אחת קצרה לפורום הנהלה, אחת מלאה עם הקייס והפירוט. נפתחות בדפדפן, בלי התקנה.</p>
+
+  <div class="cards">
+    <a class="card" href="blitz.html">
+      <span class="tag">גרסה קצרה</span>
+      <h2>מצגת בליץ</h2>
+      <p>הגרסה המהודקת לפורום הנהלה — הטיעון, הקייס והמסקנה, בלי עודף רקע.</p>
+      <span class="go">פתח את המצגת ←</span>
+    </a>
+    <a class="card" href="full.html">
+      <span class="tag">גרסה מלאה</span>
+      <h2>מצגת SDD מלאה</h2>
+      <p>16 שקפים: מהו SDD, הלולאה, מפת התפקידים, מבנה הריפו, סיכונים ובקרות.</p>
+      <span class="go">פתח את המצגת ←</span>
+    </a>
+  </div>
+
+  <hr class="rule">
+
+  <div class="repo">
+    <h3>למשוך את החומרים לקלוד קוד</h3>
+    <p>כל הקבצים — המצגות, ה-CSS, הפונטים והתמונות — נמצאים בריפו. שכפול מקומי:</p>
+    <code>git clone https://github.com/muatom/sdd-method-deck.git</code>
+    <p style="margin-top:14px">
+      או לעיין ישירות ב־<a class="plain" href="https://github.com/muatom/sdd-method-deck">github.com/muatom/sdd-method-deck</a>
+    </p>
+  </div>
+
+  <footer>ניווט במצגת: חיצים ←/→, מקש רווח, או הכפתורים בתחתית השקף.</footer>
+</div>
+</body>
+</html>
